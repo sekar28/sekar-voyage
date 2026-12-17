@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#071a33">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Threat Watch: A Plain-Language Cyber Threat Dashboard | Sekar's Voyage</title>
+  <meta name="description" content="Why I built Threat Watch: one clear page that reads the day's cyber-threat feeds, ranks what is actually being exploited, and explains each threat in plain language. Nothing is made up.">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <meta name="author" content="Sekar">
+  <meta property="og:site_name" content="Sekar's Voyage">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Threat Watch: a plain-language cyber threat dashboard | Sekar's Voyage">
+  <meta property="og:description" content="One clear page that reads the day's cyber-threat feeds, ranks what is actually being exploited, and explains each threat in plain language. Nothing is made up.">
+  <meta property="og:image" content="../images/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Threat Watch: a plain-language cyber threat dashboard", "description": "Why I built Threat Watch: one clear page that reads the day's cyber-threat feeds, ranks what is actually being exploited, and explains each threat in plain language.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "en", "author": {"@type": "Person", "name": "Sekar"}, "publisher": {"@type": "Organization", "name": "Sekar's Voyage"}}</script>
+  <link rel="stylesheet" href="../styles.css?v=8">
+  <script>(function(){try{var t=localStorage.getItem("theme");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add("js")})()</script>
+  <script src="../site.js?v=6" defer></script>
+</head>
+<body data-project="threatwatch">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="../index.html">Sekar's Voyage</a>
+      <div class="nav-tools">
+        <nav id="site-nav" aria-label="Main navigation">
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#how">How I build</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <article class="article">
+      <div class="container article-container">
+
+        <a class="back" href="../index.html#projects">&larr; Back to projects</a>
+
+        <header class="article-header">
+          <p class="eyebrow">Project story</p>
+          <h1>Threat Watch: the day's cyber threats, in plain language</h1>
+          <p class="meta">By Sekar &middot; December 2026 &middot; 7 min read</p>
+          <p class="standfirst">There is no shortage of cyber-security news. There is a shortage of time to read it, and of plain words to explain it. Threat Watch is one page that reads the feeds for me, ranks what is actually being exploited right now, and explains each threat in language anyone can follow. Everything on it is grounded in a real public source. Nothing is invented.</p>
+          <dl class="glance" data-reveal>
+            <div><dt>What it is</dt><dd>A public cyber-threat dashboard, free to read</dd></div>
+            <div><dt>Live at</dt><dd>sekar28.github.io/threat-watch</dd></div>
+            <div><dt>Sources</dt><dd>CISA KEV, NVD, EPSS, CERT-In, news and company filings</dd></div>
+            <div><dt>Refresh</dt><dd>Collected and republished every hour</dd></div>
+            <div><dt>AI</dt><dd>A small model running on my own laptop, not the cloud</dd></div>
+            <div><dt>Cost</dt><dd>Free to run and free to read; a static site, no server</dd></div>
+          </dl>
+        </header>
+
+        <div class="prose">
+
+          <h2>What it is for</h2>
+
+          <p>Every day brings a wall of security headlines: new vulnerabilities, new attacks, new advisories. Most of it is written for specialists, buried in jargon, and scattered across a dozen feeds. If you are not a full-time analyst, it is almost impossible to tell what matters today from what is simply noise.</p>
+
+          <p>Threat Watch has four goals, and it keeps to them:</p>
+
+          <ul>
+            <li><strong>One picture.</strong> Pull the important feeds into a single page instead of a dozen tabs.</li>
+            <li><strong>Priority, not volume.</strong> Put the things being <em>actively exploited</em> at the top, so the most urgent item is the first thing you see.</li>
+            <li><strong>Plain language.</strong> Explain each threat so a non-specialist can understand what it is and why it matters.</li>
+            <li><strong>No fiction.</strong> Every fact traces back to a named public source. When something is unconfirmed, it says so.</li>
+          </ul>
+
+          <h2>Where the information comes from</h2>
+
+          <p>Threat Watch does not break news of its own. It reads trusted public feeds, several times a day, and brings them together. The main ones are:</p>
+
+          <ul>
+            <li><strong>CISA KEV</strong> &mdash; the US government's list of vulnerabilities that are <em>known to be exploited</em> in the wild. This is the "patch this now" list.</li>
+            <li><strong>The NVD</strong> &mdash; newly published vulnerabilities (CVEs), the official catalogue of what has just been disclosed.</li>
+            <li><strong>EPSS</strong> &mdash; a score, from 0 to 100%, estimating how likely each vulnerability is to be exploited. It turns a long list into a ranked one.</li>
+            <li><strong>CERT-In</strong> &mdash; advisories from India's national computer emergency team.</li>
+            <li><strong>Security and company news</strong> &mdash; breach and attack reporting from several outlets, plus business news (layoffs, mergers, leadership changes) and company filings, with an India focus.</li>
+          </ul>
+
+          <p>So the news it covers is of two kinds: <strong>vulnerabilities</strong> &mdash; what is newly disclosed, what is being exploited, and how likely each one is to be used &mdash; and <strong>events</strong> &mdash; who was attacked, in which country and industry, and what happened to companies around it.</p>
+
+          <h2>One clear page</h2>
+
+          <p>The dashboard is built to be read top to bottom, like an instrument panel rather than a blog.</p>
+
+          <ul>
+            <li>A <strong>status bar</strong> at the top: the current threat level, the size of the catalogue, how much is new in the last seven days, and how many fixes are overdue, with a 14-day trend line.</li>
+            <li>A <strong>world map</strong> showing where the reported activity is.</li>
+            <li>A <strong>live feed</strong>, ranked by severity: each exploited vulnerability and each fresh CVE, with its exploit-probability score and whether a vendor fix exists.</li>
+            <li><strong>Rankings</strong> of the most-hit industries and countries over the last 24 hours, 7 days or 30 days.</li>
+            <li>A <strong>company news</strong> view, and a watchlist, CSV export, and a light and dark theme.</li>
+          </ul>
+
+          <p>For every story that comes in from the news feeds, the model tags who was hit, the country, the industry, the type of incident and the actor &mdash; and then plain code, not the model, decides whether to label it <em>Confirmed</em>, <em>Reported</em> or <em>Unverified</em>, by checking that a supporting quote actually appears in the source article. If the quote is not there, the claim is not promoted.</p>
+
+          <h2>The attack explainers</h2>
+
+          <p>A line like "CVE-2026-xxxx, improper input validation, CWE-78" means nothing to most people. So when a new vulnerability lands on the exploited list, Threat Watch writes an <strong>explainer</strong>: the model turns the advisory into clear stages &mdash; how an attacker reaches it, what they can do, and what defenders should do first &mdash; and the code draws a poster and a short animation to go with it.</p>
+
+          <p>Two rules keep the explainers honest and safe. First, every claim is checked back against the source, the same quote test as the news. Second, the explainers are strictly <strong>defensive</strong>: they describe what a weakness allows and how to defend against it, never working exploit code, commands or payloads.</p>
+
+          <h2>The attack-chain map</h2>
+
+          <p>This is the part I am most pleased with. Real attacks are rarely one vulnerability; they are a chain &mdash; through the perimeter, in via a malicious file or link, onward with a stolen login, code running on a server, and finally the damage. Threat Watch lays the current exploited vulnerabilities onto that chain.</p>
+
+          <div class="chain-band" data-reveal>
+            <figure class="post-figure" style="margin:0">
+              <svg viewBox="0 0 1000 340" role="img" aria-label="Five kill-chain layers from left to right: Perimeter, Delivery, Identity, Execution, Impact, with one illustrative path threading through all five.">
+                <!-- layer blocks -->
+                <g>
+                  <rect class="layer" x="16"  y="46" width="172" height="150" rx="14"/>
+                  <rect class="layer" x="220" y="46" width="172" height="150" rx="14"/>
+                  <rect class="layer" x="424" y="46" width="172" height="150" rx="14"/>
+                  <rect class="layer" x="628" y="46" width="172" height="150" rx="14"/>
+                  <rect class="layer" x="832" y="46" width="152" height="150" rx="14"/>
+                </g>
+                <!-- arrows between layers -->
+                <g class="arrow">
+                  <path d="M190 121 l24 0 l0 -7 l14 11 l-14 11 l0 -7 l-24 0 z"/>
+                  <path d="M394 121 l24 0 l0 -7 l14 11 l-14 11 l0 -7 l-24 0 z"/>
+                  <path d="M598 121 l24 0 l0 -7 l14 11 l-14 11 l0 -7 l-24 0 z"/>
+                  <path d="M802 121 l24 0 l0 -7 l14 11 l-14 11 l0 -7 l-24 0 z"/>
+                </g>
+                <!-- layer labels -->
+                <g>
+                  <text class="layer-name" x="40"  y="88">Perimeter</text>
+                  <text class="layer-sub"  x="40"  y="112">Internet-facing</text>
+                  <text class="layer-sub"  x="40"  y="130">devices and edge</text>
+                  <text class="layer-name" x="244" y="88">Delivery</text>
+                  <text class="layer-sub"  x="244" y="112">A malicious file,</text>
+                  <text class="layer-sub"  x="244" y="130">link or upload</text>
+                  <text class="layer-name" x="448" y="88">Identity</text>
+                  <text class="layer-sub"  x="448" y="112">Stolen or weak</text>
+                  <text class="layer-sub"  x="448" y="130">logins and access</text>
+                  <text class="layer-name" x="652" y="88">Execution</text>
+                  <text class="layer-sub"  x="652" y="112">Code runs on</text>
+                  <text class="layer-sub"  x="652" y="130">the server</text>
+                  <text class="layer-name" x="856" y="88">Impact</text>
+                  <text class="layer-sub"  x="856" y="112">Data stolen,</text>
+                  <text class="layer-sub"  x="856" y="130">ransomware</text>
+                </g>
+                <!-- illustrative path through all five -->
+                <path class="path-line" d="M102 252 L306 252 L510 252 L714 252 L908 252"/>
+                <g>
+                  <circle class="path-node" cx="102" cy="252" r="15"/>
+                  <circle class="path-node" cx="306" cy="252" r="15"/>
+                  <circle class="path-node" cx="510" cy="252" r="15"/>
+                  <circle class="path-node" cx="714" cy="252" r="15"/>
+                  <circle class="path-node" cx="908" cy="252" r="15"/>
+                  <text class="path-num" x="102" y="257">1</text>
+                  <text class="path-num" x="306" y="257">2</text>
+                  <text class="path-num" x="510" y="257">3</text>
+                  <text class="path-num" x="714" y="257">4</text>
+                  <text class="path-num" x="908" y="257">5</text>
+                </g>
+                <text class="path-tag" x="16" y="300">One illustrative path &mdash; a worked example, not a real recorded attack.</text>
+              </svg>
+            </figure>
+            <figcaption>The five layers of a typical attack. Today's exploited vulnerabilities are placed into the layer they belong to, from their technical class. The dashed path is one worked example of how a chain could run &mdash; drawn so people can picture it, never a claim that these steps happened.</figcaption>
+          </div>
+
+          <p>Two things build this map, and they do very different jobs. <strong>The placement is done by code</strong>: each vulnerability goes into a layer from its own technical class and the platform it affects. That part is deterministic &mdash; the same facts always give the same picture &mdash; and the tags on each item (exploited, ransomware-linked, fix overdue) come only from real data for that specific vulnerability.</p>
+
+          <p><strong>The worked example is done by the model.</strong> Once a day&rsquo;s items are placed, the local model picks a handful of the real, highest-risk ones &mdash; favouring the highest exploit scores and the most recent &mdash; and writes one illustrative path through the layers, so a reader can picture how a chain might run. It is labelled, every time, as an example: not an observed attack, and not a claim that these particular vulnerabilities were ever chained together or that any organisation was breached. The model may only choose from the real items on the board. It is never allowed to invent one.</p>
+
+          <h2>The beauty of it: how it is built</h2>
+
+          <p>The design idea behind Threat Watch is a simple rule I call <strong>grounding first</strong>: plain code establishes every fact, and the AI is only ever allowed to <em>phrase</em> or <em>choose</em>, never to assert. The model writes the sentences and picks the example; the code decides what is true. That is why it can use AI heavily and still never make things up.</p>
+
+          <p>The rest of the architecture follows from wanting it cheap, private and reliable:</p>
+
+          <ul>
+            <li><strong>A collector runs on my laptop every hour.</strong> It fetches the feeds, scores and ranks them, tags the news, builds the explainers and the attack-chain map, and saves a snapshot.</li>
+            <li><strong>The AI is a small model running locally.</strong> No data is sent to a cloud service, and there is no per-use bill &mdash; the heavy language work happens on hardware I already own.</li>
+            <li><strong>The public site is just static files.</strong> The snapshot becomes a single data file, and a checked copy of the page is pushed to GitHub Pages every hour. Visitors get a fast, plain web page. There is no live server to attack, no database exposed, and nothing to pay for hosting.</li>
+            <li><strong>Every machine-made claim is checked.</strong> The quote-must-appear test, the fixed set of allowed tags, and the code-owned verdicts mean a confident-sounding model answer still cannot put an unsupported statement on the page.</li>
+          </ul>
+
+          <h2>Honest about the limits</h2>
+
+          <ul>
+            <li>It is a reader, not an investigator. It summarises public feeds; it does not have private intelligence, and a feed that is wrong can carry through, which is why unconfirmed items are labelled.</li>
+            <li>The attack-chain example is a teaching aid. It shows how a chain could run in general, not a specific incident.</li>
+            <li>The explainers are for understanding and defence only. They never include anything that would help carry out an attack.</li>
+          </ul>
+
+        </div>
+
+        <div class="article-footer" data-reveal>
+          <h2>See it live</h2>
+          <p>Threat Watch is free to read and refreshes itself every hour. Open it and the most urgent item is the first thing you will see.</p>
+          <a class="download" href="https://sekar28.github.io/threat-watch/" rel="noopener">Open Threat Watch</a>
+          <p class="more-links"><a href="https://sekar28.github.io/threat-watch/about.html" rel="noopener">About &amp; sources</a></p>
+        </div>
+
+        <a class="next" href="voice-dashboard.html" data-reveal data-project="dashboard">
+          <img src="../images/dashboard-home-v2-640.webp" alt="Voice Dashboard home screen" width="640" height="400" loading="lazy" decoding="async">
+          <span class="next-body">
+            <span class="eyebrow-sm">Read next &middot; Voice Dashboard</span>
+            <strong>A dashboard you talk to</strong>
+            <span>A hands-free second-monitor dashboard with local AI and phone alerts, that always asks before it acts.</span>
+          </span>
+        </a>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">Sekar's Voyage</a>
+        <p>Free tools built with AI, for security and beyond.</p>
+      </div>
+      <nav aria-label="Projects">
+        <p class="footer-title">Projects</p>
+        <a href="../projects/voice-dashboard.html">Voice Dashboard</a>
+        <a href="../projects/system-utilities.html">System Utilities</a>
+        <a href="../projects/lapdrop.html">LapDrop</a>
+        <a href="../projects/threat-watch.html">Threat Watch</a>
+        <a href="../projects/raspberry-pi-hub.html">Raspberry Pi hub</a>
+      </nav>
+      <nav aria-label="Site">
+        <p class="footer-title">Site</p>
+        <a href="../index.html#how">How I build</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-base">
+      <p>&copy; 2026 Sekar's Voyage</p>
+      <p>Built with AI tools, shared free.</p>
+      <p class="visit-note" hidden>Views: <span data-page>0</span> on this page, <span data-all>0</span> on the site. Counted without cookies or personal data.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

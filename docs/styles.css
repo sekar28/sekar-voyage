@@ -2891,6 +2891,36 @@ html {
   --ptag: #9a3d12;
 }
 
+[data-project="threatwatch"] {
+  --pa: #17a9c4;
+  --pb: #8a7bff;
+  --pd: #0c5768;
+  --pbtn: #0e6f85;
+  --pink: light-dark(#0a6073, #63d2e6);
+  --ptint: light-dark(#e2f3f7, #0f2f39);
+  --ptag: #0c5768;
+}
+
+/* Threat Watch: card art + kill-chain diagram, inline SVG on a dark panel, themed by the accent tokens */
+.tw-art { display: block; width: 100%; height: 100%; background: #061a2a; }
+.tw-art .cell { fill: color-mix(in srgb, var(--pa) 24%, #061a2a); stroke: var(--pa); stroke-width: 2; }
+.tw-art .cell.hot { fill: color-mix(in srgb, var(--pb) 36%, #061a2a); stroke: var(--pb); }
+.tw-art .flow { stroke: var(--pb); stroke-width: 2.5; fill: none; }
+.tw-art .dot { fill: var(--pb); }
+.tw-art .lbl { fill: #d6ecf3; font: 700 15px/1 system-ui, sans-serif; }
+.tw-art .spark { stroke: var(--pa); stroke-width: 2.5; fill: none; }
+
+.chain-band { margin: 1.6rem 0; }
+.chain-band svg { width: 100%; height: auto; display: block; background: #061a2a; border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.chain-band .layer { fill: color-mix(in srgb, var(--pa) 16%, #061a2a); stroke: var(--pa); stroke-width: 1.5; }
+.chain-band .layer-name { fill: #e6f5fa; font: 700 17px/1 system-ui, sans-serif; }
+.chain-band .layer-sub { fill: #9fb6c2; font: 400 13px/1.2 system-ui, sans-serif; }
+.chain-band .arrow { fill: var(--pa); }
+.chain-band .path-line { stroke: var(--pb); stroke-width: 3; fill: none; stroke-dasharray: 7 6; }
+.chain-band .path-node { fill: var(--pb); stroke: #061a2a; stroke-width: 2; }
+.chain-band .path-num { fill: #fff; font: 700 13px/1 system-ui, sans-serif; text-anchor: middle; }
+.chain-band .path-tag { fill: #c7b9ff; font: 700 13px/1 system-ui, sans-serif; }
+
 .video-figure { max-width: 520px; margin-inline: auto; }
 .video-figure video {
   display: block; width: 100%; height: auto; aspect-ratio: 4 / 5;
